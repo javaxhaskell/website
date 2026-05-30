@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#e8eef4"/>
+  <rect x="2" y="2" width="28" height="28" rx="6" stroke="#89d1f3" stroke-width="2" fill="#f4f8fc"/>
+  <text x="16" y="21" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#3a5a7c">AS</text>
+</svg>
