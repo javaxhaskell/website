@@ -169,7 +169,7 @@ function ExperiencePanel() {
                 className={cn(
                   "planet-panel__experience-logo",
                   entry.logoTreatment === "screen" && "planet-panel__experience-logo--screen",
-                  entry.logoScale && "planet-panel__experience-logo--zoom",
+                  entry.logoScale ? "planet-panel__experience-logo--zoom" : undefined,
                 )}
               >
                 <img
